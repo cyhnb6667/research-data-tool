@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Windows executable build output
+*.exe
+
+# Generated icon (built in CI, not committed)
+*.ico
